@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helper */
+html, body, #__next {
+  height: 100%;
+}
+
+/* custom utility example */
+.gradient-bg {
+  background: linear-gradient(135deg, rgba(99,102,241,0.08), rgba(99,102,241,0.02));
+}
